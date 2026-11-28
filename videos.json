@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "CNyn8PXlRfc",
+      "title": "El Arte Taoísta de Soltar : Deja de Luchar y Encuentra la Paz",
+      "date": "2026-11-28T10:00:03+00:00"
+    },
+    {
       "id": "MAL5dDQZt_U",
       "title": "3 lugares de Japón que parecen de otro mundo 🇯🇵 #sabiasque #japón #datoscuriosos",
       "date": "2026-11-26T18:05:06+00:00"
@@ -39,11 +44,6 @@
       "id": "Yzd6fmMSNC8",
       "title": "El Arte de Vivir Sin Compararte con Nadie : La Sabiduría Del Tao",
       "date": "2026-11-12T16:09:14+00:00"
-    },
-    {
-      "id": "z0SJbjQFXsU",
-      "title": "Cuanto Menos Fuerzas las Cosas, Más Consigues | La Sabiduría del Tao",
-      "date": "2026-11-10T19:33:28+00:00"
     }
   ]
 }
