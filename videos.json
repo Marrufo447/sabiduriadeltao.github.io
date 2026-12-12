@@ -1,6 +1,11 @@
 {
   "videos": [
     {
+      "id": "opHN-N4J6f8",
+      "title": "El Arte de Soltar Sin Rendirse : La Sabiduría Del Tao",
+      "date": "2026-12-12T02:23:51+00:00"
+    },
+    {
       "id": "tdEXeMGTWL0",
       "title": "El Arte de Vivir Sin Tener Que Demostrar Nada : La Sabiduría Del Tao",
       "date": "2026-12-11T00:21:58+00:00"
@@ -39,11 +44,6 @@
       "id": "MTI37UGHJKI",
       "title": "La Historia Taoísta Que Cambiará Cómo Ves tus Problemas #taoismo #filosofia #reflexion",
       "date": "2026-11-30T23:01:28+00:00"
-    },
-    {
-      "id": "CNyn8PXlRfc",
-      "title": "La Ley Taoísta del No Forzar: Por Qué Soltar Trae Calma",
-      "date": "2026-11-28T10:00:03+00:00"
     }
   ]
 }
